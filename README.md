@@ -107,4 +107,4 @@ The version of this script in the repository has had the Wi-Fi SSID and password
 
 ## Screenshots
 
-> _Add screenshots of the terminal progress bar and completion popup here_
+![Deployment log output](screenshots/Screenshot%20(170).png)
